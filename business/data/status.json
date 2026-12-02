@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T20:00+09:00",
+ "updatedAt": "2026-12-03T02:38+09:00",
  "programs": {
   "소상공인 경영안정 바우처": {
    "kind": "notice",
@@ -337,18 +337,6 @@
      "start": null,
      "end": null,
      "period": "예산 소진시까지",
-     "regions": [
-      "울산"
-     ]
-    },
-    {
-     "id": "PBLN_000000000121001",
-     "title": "[울산] 소상공인 포장재 구입비 긴급 지원 사업 공고(온라인 판로ㆍ마케팅 지원)",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121001",
-     "org": "울산광역시",
-     "start": null,
-     "end": null,
-     "period": "선착순 접수",
      "regions": [
       "울산"
      ]
@@ -819,7 +807,18 @@
   },
   "창업중심대학 (예비창업자)": {
    "kind": "notice",
-   "national": [],
+   "national": [
+    {
+     "id": "PBLN_000000000128233",
+     "title": "2027년 창업중심대학 신규 주관기관 모집 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233",
+     "org": "중소벤처기업부",
+     "start": "2026-12-02",
+     "end": "2026-12-23",
+     "period": "2026-12-02 ~ 2026-12-23",
+     "regions": []
+    }
+   ],
    "local": []
   },
   "청년창업사관학교": {
