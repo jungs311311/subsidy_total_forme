@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T15:52+09:00",
+ "updatedAt": "2026-12-10T19:32+09:00",
  "programs": {
   "소상공인 경영안정 바우처": {
    "kind": "notice",
@@ -612,12 +612,33 @@
   },
   "희망리턴패키지 경영개선 지원": {
    "kind": "notice",
-   "national": [],
+   "national": [
+    {
+     "id": "PBLN_000000000128336",
+     "title": "2027년 희망리턴패키지 재기사업화(재창업) 홈플러스 피해 소상공인 지원 모집 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336",
+     "org": "중소벤처기업부",
+     "start": "2026-12-09",
+     "end": "2026-12-23",
+     "period": "2026-12-09 ~ 2026-12-23",
+     "regions": []
+    }
+   ],
    "local": []
   },
   "희망리턴패키지 (폐업·재창업)": {
    "kind": "notice",
    "national": [
+    {
+     "id": "PBLN_000000000128336",
+     "title": "2027년 희망리턴패키지 재기사업화(재창업) 홈플러스 피해 소상공인 지원 모집 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336",
+     "org": "중소벤처기업부",
+     "start": "2026-12-09",
+     "end": "2026-12-23",
+     "period": "2026-12-09 ~ 2026-12-23",
+     "regions": []
+    },
     {
      "id": "PBLN_000000000117676",
      "title": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
