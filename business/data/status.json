@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-14T19:02+09:00",
+ "updatedAt": "2026-12-16T01:06+09:00",
  "programs": {
   "소상공인 경영안정 바우처": {
    "kind": "notice",
    "national": [
     {
-     "id": "PBLN_000000000117908",
-     "title": "소상공인 경영안정 바우처 지원사업 시행 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117908",
+     "id": "PBLN_000000000128398",
+     "title": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128398",
      "org": "중소벤처기업부",
      "start": null,
      "end": null,
