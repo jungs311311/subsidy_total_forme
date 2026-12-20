@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-19T10:37+09:00",
+ "updatedAt": "2026-12-20T10:21+09:00",
  "source": "기업마당(bizinfo.go.kr) 지원사업정보 API",
- "fetched": 1050,
- "count": 985,
+ "fetched": 1043,
+ "count": 978,
  "items": [
   {
    "id": "PBLN_000000000128352",
@@ -16268,39 +16268,6 @@
    "forSmall": false
   },
   {
-   "id": "PBLN_000000000121736",
-   "title": "[경남] 2026년 경남 관광객 유치 인센티브 지원계획 변경 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121736",
-   "applyUrl": "https://tour.gyeongnam.go.kr/board/list.gyeong?boardId=BBS_0000861&menuCd=DOM_000009414004000000&contentsSid=9035&cpath=",
-   "org": "경상남도",
-   "execOrg": "직접수행",
-   "target": "중소기업",
-   "field": "경영",
-   "summary": "「경상남도 관광진흥에 관한 조례」 제4조 또는 제6조에 따라 국내ㆍ외 관광객 유치 증대를 위한 「2026년 관광객 유치 인센티브 지원 변경 계획」을 다음과 같이 공고합니다. ☞ 관광진흥법 제3조 및 같은 법 시행령 제2조제1항에 의한 여행업체 ☞ 숙박비, 차량임차비, 크루즈 유치비, 전세기 유치비, OTA 상품 지원비 지원",
-   "period": "예산 소진시까지",
-   "start": null,
-   "end": null,
-   "regions": [
-    "경남"
-   ],
-   "tags": [
-    "경영",
-    "2026",
-    "경상남도",
-    "직접수행",
-    "숙박비",
-    "차량임차비",
-    "전세기",
-    "크루즈",
-    "유치비",
-    "OTA",
-    "지원비",
-    "여행"
-   ],
-   "created": "2026-05-08",
-   "forSmall": false
-  },
-  {
    "id": "PBLN_000000000118858",
    "title": "[경남] 2026년 경남 수도권 투자유치 거점센터 데모데이ㆍ멘토링 데이 참기기업 모집 공고",
    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118858",
@@ -25087,38 +25054,6 @@
    "forSmall": true
   },
   {
-   "id": "PBLN_000000000123019",
-   "title": "[인천] 2026년 7차 중소기업육성자금 지원 공고(기술전환지원 융자자금 신설)",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123019",
-   "applyUrl": "https://bizok.incheon.go.kr/open_content/support.do?act=detail&policyno=7040&keyfield=poilicy_nm&keyword=%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%9C%A1%EC%84%B1",
-   "org": "인천광역시",
-   "execOrg": "인천테크노파크",
-   "target": "중소기업",
-   "field": "금융",
-   "summary": "「인천광역시 중소기업 육성기금 설치 및 운용조례」 제13조 규정 등에 의거 ‘2026년도 인천광역시 중소기업 육성자금 지원(7차)’을 다음과 같이 공고합니다. ☞ 인천 소재 중소 제조기업 또는 벤처기업(예비벤처기업 포함) ※ 자세한 지원대상 공고문 참조 ☞ 기계구입자금, 공장확보, 벤처창업자금, 에너지효율화자금, 재해기업자금, 기술이전기업(기계, 공장, R&D) 등 지원 ※ 자세한 지원내용…",
-   "period": "예산 소진시까지",
-   "start": null,
-   "end": null,
-   "regions": [
-    "인천"
-   ],
-   "tags": [
-    "금융",
-    "2026",
-    "공공기술",
-    "기술전환",
-    "전략산업",
-    "육성기금",
-    "인천테크노파크",
-    "제조기업",
-    "인천광역시",
-    "융자",
-    "중소기업"
-   ],
-   "created": "2026-06-10",
-   "forSmall": false
-  },
-  {
    "id": "PBLN_000000000124861",
    "title": "[인천] 2026년 8차 중소기업육성자금 지원 공고",
    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124861",
@@ -25530,39 +25465,6 @@
     "기업부설연구소"
    ],
    "created": "2026-03-03",
-   "forSmall": false
-  },
-  {
-   "id": "PBLN_000000000118017",
-   "title": "[인천] 2026년 중소기업육성자금 지원계획 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118017",
-   "applyUrl": "https://bizok.incheon.go.kr/open_content/",
-   "org": "인천광역시",
-   "execOrg": "인천테크노파크",
-   "target": "중소기업",
-   "field": "금융",
-   "summary": "「인천광역시 중소기업경영안정자금 지원 및 운용조례」 제6조및 「인천광역시 중소기업 육성기금 설치 및 운용조례」 제13조의 규정에 의거 2026년도 인천광역시 중소기업육성자금지원계획을 다음과 같이 공고합니다. ☞ 인천소재 제조업 또는 제조업관련업 중소기업 등 ※ 자금별 지원대상 상이, 공고문 참조 ☞ 경영안정자금(이자차액보전, 매출채권보험 보험료, 협약보증), 구조고도화자금(기계ㆍ공장 지원확보…",
-   "period": "예산 소진시까지",
-   "start": null,
-   "end": null,
-   "regions": [
-    "인천"
-   ],
-   "tags": [
-    "금융",
-    "기금융자",
-    "구조구도화",
-    "매출채권보험보험료",
-    "2026",
-    "매출채권보험",
-    "이자차액보전",
-    "이자차액",
-    "협약보증",
-    "경영안정자금",
-    "보험료",
-    "운전자금"
-   ],
-   "created": "2026-01-30",
    "forSmall": false
   },
   {
@@ -26023,37 +25925,6 @@
    "forSmall": false
   },
   {
-   "id": "PBLN_000000000125650",
-   "title": "[인천] 인천형 특별 경영안전자금 지원사업 NH농협은행 협업 자금 추가 지원 변경 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125650",
-   "applyUrl": "https://bizok.incheon.go.kr/open_content/support.do?act=detail&policyno=6729",
-   "org": "인천광역시",
-   "execOrg": "인천테크노파크",
-   "target": "중소기업",
-   "field": "금융",
-   "summary": "인천광역시 중소기업경영안정자금 지원 및 운용조례 제6조 규정 등에 의거 「인천형 특별 경영안정자금」 지원사업인 'NH농협은행 협업 자금' 추가 지원을 다음과 같이 변경 공고합니다. ☞ 인천소재 제조업 또는 제조업관련업 중소기업 - 경영안정자금 지원 업종(관내 공장을 운영중인 제조기업 또는 제조업관련업)을 영위하면서 NH농협은행 대출이 가능한 기업 - 신청일 현재 인천시 경영안정자금(이차보전)…",
-   "period": "예산 소진시까지",
-   "start": null,
-   "end": null,
-   "regions": [
-    "인천"
-   ],
-   "tags": [
-    "금융",
-    "2026",
-    "이자차액보전",
-    "경영안정자금",
-    "운전자금",
-    "이차보전",
-    "인천테크노파크",
-    "인천광역시",
-    "제조업",
-    "중소기업"
-   ],
-   "created": "2026-08-21",
-   "forSmall": false
-  },
-  {
    "id": "PBLN_000000000125649",
    "title": "[인천] 인천형 특별 경영안전자금 지원사업 하나은행 협업 자금 지원 변경 공고",
    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125649",
@@ -26181,39 +26052,6 @@
     "운전자금"
    ],
    "created": "2026-03-30",
-   "forSmall": false
-  },
-  {
-   "id": "PBLN_000000000117611",
-   "title": "[인천] 지역 중소기업 금융지원 강화를 위한 금융기관(NH농협은행) 협업 특별 경영안정자금 추가 지원 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117611",
-   "applyUrl": "https://bizok.incheon.go.kr/open_content/support.do?act=detail&policyno=6729&pgno=2",
-   "org": "인천광역시",
-   "execOrg": "인천테크노파크",
-   "target": "중소기업",
-   "field": "금융",
-   "summary": "인천광역시 중소기업경영안정자금 지원 및 운용조례 제6조의 규정에 의거 「금융기관(NH농협은행) 협업 특별 경영안정자금」추가 지원(3차)를 다음과 같이 공고합니다. ☞ 인천소재 제조업 또는 제조업관련업 중소기업 ※ 자세한 사항 공고문 참조 ☞ 은행 대출 운전자금의 이자차액보전 지원 - 지원 한도 : 일반기업 10억원(우대10~100억원, 업체별 세부심사기준에 따라 다름) - 지원 기간 : 1년…",
-   "period": "예산 소진시까지",
-   "start": null,
-   "end": null,
-   "regions": [
-    "인천"
-   ],
-   "tags": [
-    "금융",
-    "2026",
-    "제조업관련업",
-    "중소기업경영안정자금",
-    "이자차액보전",
-    "특별경영안정자금",
-    "금리",
-    "경영안정자금",
-    "운전자금",
-    "인천테크노파크",
-    "인천광역시",
-    "제조업"
-   ],
-   "created": "2026-01-20",
    "forSmall": false
   },
   {
@@ -29100,38 +28938,6 @@
    "forSmall": true
   },
   {
-   "id": "PBLN_000000000117805",
-   "title": "[제주] 제주시 2026년 1인 소상공인 출산급여 지원 사업 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117805",
-   "applyUrl": "",
-   "org": "제주특별자치도",
-   "execOrg": "기초자치단체",
-   "target": "소상공인",
-   "field": "경영",
-   "summary": "제주시에서는 소득활동을 하는 소상공인의 출산 후 소득단절에 대해 경제적 부담 완화 및 안정적인 사업 환경 조성을 지원하고자 1인 소상공인 출산급여 지원 사업을 아래와 같이 공고하오니 제주시 소상공인 여러분의 많은 신청바랍니다. ☞ 당해연도 출산한 제주도 내 1인 여성 소상공인 ※ 자세한 지원대상 공고문 참조 ☞ 출산급여(월 30만원 × 3개월(총 90만원)) 지원",
-   "period": "예산 소진시까지",
-   "start": null,
-   "end": null,
-   "regions": [
-    "제주"
-   ],
-   "tags": [
-    "금융",
-    "경영",
-    "출산급여",
-    "소득단절",
-    "2026",
-    "여성소상공인",
-    "1인소상공인",
-    "제주시",
-    "제주특별자치도",
-    "기초자치단체",
-    "소상공인"
-   ],
-   "created": "2026-01-23",
-   "forSmall": true
-  },
-  {
    "id": "PBLN_000000000125496",
    "title": "[제주] 제주우수제품품질인증(JQ) 인증기업 시험성적서 비용 지원 참여기업 모집 공고",
    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125496",
@@ -30269,39 +30075,6 @@
     "중소기업"
    ],
    "created": "2026-10-23",
-   "forSmall": false
-  },
-  {
-   "id": "PBLN_000000000121254",
-   "title": "[충북] 2026년 B2C 해외쇼핑몰 판매지원 사업 참여기업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121254",
-   "applyUrl": "https://cbgms.chungbuk.go.kr/export/joinBusinessView.jsp?busi_support_cd=MjA2OQ==&busi_section=1&actionName=&pageNum=1&search_gubun=&search_section=&search_type=A.BUSI_SUPPORT_NM&search_keyword=",
-   "org": "충청북도",
-   "execOrg": "청주상공회의소",
-   "target": "중소기업",
-   "field": "수출",
-   "summary": "충청북도와 청주상공회의소는 도내 수출기업의 해외시장 진출 기반을 강화하고, 글로벌 소비자 접근성을 제고하기 위해 「2026 B2C 해외쇼핑몰 판매지원」사업을 추진하오니 관심있는 기업에서는 적극 신청하시기 바랍니다. ☞ 도내 중소ㆍ중견기업 ※ 도내 본점 또는 공장 소재지 업체만 지원 가능 ☞ 플랫폼 내ㆍ외부 마케팅 비용 일부(기업당 연 최대 3,500천원) 지원 - 플랫폼 : 아마존(모든 국가…",
-   "period": "예산 소진시까지",
-   "start": null,
-   "end": null,
-   "regions": [
-    "충북"
-   ],
-   "tags": [
-    "수출",
-    "청주상공회의소",
-    "충청북도",
-    "2026",
-    "중소기업",
-    "중견",
-    "B2C",
-    "해외쇼핑몰",
-    "아마존",
-    "라쿠텐",
-    "쇼피",
-    "라자다"
-   ],
-   "created": "2026-04-24",
    "forSmall": false
   },
   {
