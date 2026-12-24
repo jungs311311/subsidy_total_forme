@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:25+09:00",
+ "updatedAt": "2026-12-24T11:48+09:00",
  "programs": {
   "소상공인 경영안정 바우처": {
    "kind": "notice",
@@ -588,33 +588,12 @@
   },
   "희망리턴패키지 경영개선 지원": {
    "kind": "notice",
-   "national": [
-    {
-     "id": "PBLN_000000000128336",
-     "title": "2027년 희망리턴패키지 재기사업화(재창업) 홈플러스 피해 소상공인 지원 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336",
-     "org": "중소벤처기업부",
-     "start": "2026-12-09",
-     "end": "2026-12-23",
-     "period": "2026-12-09 ~ 2026-12-23",
-     "regions": []
-    }
-   ],
+   "national": [],
    "local": []
   },
   "희망리턴패키지 (폐업·재창업)": {
    "kind": "notice",
    "national": [
-    {
-     "id": "PBLN_000000000128336",
-     "title": "2027년 희망리턴패키지 재기사업화(재창업) 홈플러스 피해 소상공인 지원 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336",
-     "org": "중소벤처기업부",
-     "start": "2026-12-09",
-     "end": "2026-12-23",
-     "period": "2026-12-09 ~ 2026-12-23",
-     "regions": []
-    },
     {
      "id": "PBLN_000000000117676",
      "title": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
@@ -757,6 +736,16 @@
    "kind": "notice",
    "national": [
     {
+     "id": "PBLN_000000000128512",
+     "title": "2027년 중소기업 정책자금 융자계획 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128512",
+     "org": "중소벤처기업부",
+     "start": null,
+     "end": null,
+     "period": "예산 소진시까지",
+     "regions": []
+    },
+    {
      "id": "PBLN_000000000128114",
      "title": "2026년 중소기업 정책자금 융자계획 변경 공고",
      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128114",
@@ -791,18 +780,7 @@
   },
   "창업중심대학 (예비창업자)": {
    "kind": "notice",
-   "national": [
-    {
-     "id": "PBLN_000000000128233",
-     "title": "2027년 창업중심대학 신규 주관기관 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233",
-     "org": "중소벤처기업부",
-     "start": "2026-12-02",
-     "end": "2026-12-23",
-     "period": "2026-12-02 ~ 2026-12-23",
-     "regions": []
-    }
-   ],
+   "national": [],
    "local": []
   },
   "청년창업사관학교": {

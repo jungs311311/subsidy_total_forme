@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T02:39:28.126445+00:00",
+  "checked_at": "2026-12-24T02:48:01.539256+00:00",
   "mode": "auto",
   "sources": {
     "business_sheet": {
@@ -10,8 +10,7 @@
     },
     "bizinfo": {
       "ok": true,
-      "method": "mirror",
-      "reason": "api_failed"
+      "method": "api"
     },
     "gov24": {
       "ok": true,
