@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:50+09:00",
+ "updatedAt": "2026-12-31T11:51+09:00",
  "programs": {
   "소상공인 경영안정 바우처": {
    "kind": "notice",
@@ -20,6 +20,16 @@
   "자영업자 고용보험료 지원": {
    "kind": "notice",
    "national": [
+    {
+     "id": "PBLN_000000000128605",
+     "title": "2027년 소상공인 고용보험료 지원사업 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128605",
+     "org": "중소벤처기업부",
+     "start": null,
+     "end": null,
+     "period": "예산 소진시까지",
+     "regions": []
+    },
     {
      "id": "PBLN_000000000117022",
      "title": "2026년 소상공인 고용보험료 지원사업 공고",
@@ -320,6 +330,16 @@
    "kind": "notice",
    "national": [
     {
+     "id": "PBLN_000000000128599",
+     "title": "2027년 중소벤처기업부 소상공인 정책자금 융자사업 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128599",
+     "org": "중소벤처기업부",
+     "start": null,
+     "end": null,
+     "period": "세부사업별 상이",
+     "regions": []
+    },
+    {
      "id": "PBLN_000000000128098",
      "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
@@ -360,6 +380,16 @@
   "청년고용연계자금": {
    "kind": "notice",
    "national": [
+    {
+     "id": "PBLN_000000000128599",
+     "title": "2027년 중소벤처기업부 소상공인 정책자금 융자사업 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128599",
+     "org": "중소벤처기업부",
+     "start": null,
+     "end": null,
+     "period": "세부사업별 상이",
+     "regions": []
+    },
     {
      "id": "PBLN_000000000128098",
      "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
@@ -402,6 +432,16 @@
    "kind": "notice",
    "national": [
     {
+     "id": "PBLN_000000000128599",
+     "title": "2027년 중소벤처기업부 소상공인 정책자금 융자사업 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128599",
+     "org": "중소벤처기업부",
+     "start": null,
+     "end": null,
+     "period": "세부사업별 상이",
+     "regions": []
+    },
+    {
      "id": "PBLN_000000000128098",
      "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
@@ -443,6 +483,16 @@
    "kind": "notice",
    "national": [
     {
+     "id": "PBLN_000000000128599",
+     "title": "2027년 중소벤처기업부 소상공인 정책자금 융자사업 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128599",
+     "org": "중소벤처기업부",
+     "start": null,
+     "end": null,
+     "period": "세부사업별 상이",
+     "regions": []
+    },
+    {
      "id": "PBLN_000000000128098",
      "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
@@ -483,6 +533,16 @@
   "긴급경영안정자금 (재해 피해)": {
    "kind": "notice",
    "national": [
+    {
+     "id": "PBLN_000000000128599",
+     "title": "2027년 중소벤처기업부 소상공인 정책자금 융자사업 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128599",
+     "org": "중소벤처기업부",
+     "start": null,
+     "end": null,
+     "period": "세부사업별 상이",
+     "regions": []
+    },
     {
      "id": "PBLN_000000000128098",
      "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
@@ -548,6 +608,16 @@
   "긴급경영안정자금 (일시적 경영애로)": {
    "kind": "notice",
    "national": [
+    {
+     "id": "PBLN_000000000128599",
+     "title": "2027년 중소벤처기업부 소상공인 정책자금 융자사업 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128599",
+     "org": "중소벤처기업부",
+     "start": null,
+     "end": null,
+     "period": "세부사업별 상이",
+     "regions": []
+    },
     {
      "id": "PBLN_000000000128098",
      "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
@@ -620,6 +690,16 @@
   "재도전특별자금": {
    "kind": "notice",
    "national": [
+    {
+     "id": "PBLN_000000000128599",
+     "title": "2027년 중소벤처기업부 소상공인 정책자금 융자사업 공고",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128599",
+     "org": "중소벤처기업부",
+     "start": null,
+     "end": null,
+     "period": "세부사업별 상이",
+     "regions": []
+    },
     {
      "id": "PBLN_000000000128098",
      "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
