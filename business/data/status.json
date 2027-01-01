@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T11:51+09:00",
+ "updatedAt": "2027-01-01T11:56+09:00",
  "programs": {
   "소상공인 경영안정 바우처": {
    "kind": "notice",
@@ -41,20 +41,7 @@
      "regions": []
     }
    ],
-   "local": [
-    {
-     "id": "PBLN_000000000117889",
-     "title": "[제주] 2026년 소상공인 고용보험료 지원 사업 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117889",
-     "org": "제주특별자치도",
-     "start": "2026-01-26",
-     "end": "2026-12-31",
-     "period": "2026-01-26 ~ 2026-12-31",
-     "regions": [
-      "제주"
-     ]
-    }
-   ]
+   "local": []
   },
   "두루누리 사회보험료 지원": {
    "kind": "law",
@@ -86,30 +73,6 @@
     }
    ],
    "local": [
-    {
-     "id": "PBLN_000000000118393",
-     "title": "[울산] 2026년 청년일자리도약장려금 기업 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118393",
-     "org": "울산광역시",
-     "start": "2026-01-26",
-     "end": "2026-12-31",
-     "period": "2026-01-26 ~ 2026-12-31",
-     "regions": [
-      "울산"
-     ]
-    },
-    {
-     "id": "PBLN_000000000117891",
-     "title": "[충북] 2026년 청년일자리도약장려금 사업 참여기업 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117891",
-     "org": "고용노동부",
-     "start": "2026-01-26",
-     "end": "2026-12-31",
-     "period": "2026-01-26 ~ 2026-12-31",
-     "regions": [
-      "충북"
-     ]
-    },
     {
      "id": "PBLN_000000000127200",
      "title": "[서울] 2026년 청년일자리도약장려금 참여기업 모집 공고",
