@@ -1,20 +1,9 @@
 {
- "updatedAt": "2027-01-01T11:56+09:00",
+ "updatedAt": "2027-01-02T11:46+09:00",
  "programs": {
   "소상공인 경영안정 바우처": {
    "kind": "notice",
-   "national": [
-    {
-     "id": "PBLN_000000000128398",
-     "title": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128398",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
-    }
-   ],
+   "national": [],
    "local": []
   },
   "자영업자 고용보험료 지원": {
@@ -24,16 +13,6 @@
      "id": "PBLN_000000000128605",
      "title": "2027년 소상공인 고용보험료 지원사업 공고",
      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128605",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
-    },
-    {
-     "id": "PBLN_000000000117022",
-     "title": "2026년 소상공인 고용보험료 지원사업 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117022",
      "org": "중소벤처기업부",
      "start": null,
      "end": null,
@@ -50,53 +29,8 @@
   },
   "청년일자리도약장려금": {
    "kind": "notice",
-   "national": [
-    {
-     "id": "PBLN_000000000119490",
-     "title": "2026년 청년일자리도약장려금 참여기업 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119490",
-     "org": "고용노동부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
-    },
-    {
-     "id": "PBLN_000000000119137",
-     "title": "2026년 청년일자리 도약장려금 참여기업 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119137",
-     "org": "고용노동부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
-    }
-   ],
+   "national": [],
    "local": [
-    {
-     "id": "PBLN_000000000127200",
-     "title": "[서울] 2026년 청년일자리도약장려금 참여기업 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127200",
-     "org": "고용노동부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "서울"
-     ]
-    },
-    {
-     "id": "PBLN_000000000125810",
-     "title": "[서울] 강남구 2026년 청년일자리도약장려금 참여기업 모집 공고(하이테커 강남지사)",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125810",
-     "org": "고용노동부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "서울"
-     ]
-    },
     {
      "id": "PBLN_000000000124273",
      "title": "[경기] 수원시ㆍ용인시ㆍ화성시 2026년 청년일자리도약장려금(수도권형) 참여기업 모집 공고",
@@ -107,67 +41,6 @@
      "period": "예산 소진시까지",
      "regions": [
       "경기"
-     ]
-    },
-    {
-     "id": "PBLN_000000000121195",
-     "title": "[충북] 2026년 청년일자리도약장려금 사업 참여기업 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121195",
-     "org": "고용노동부",
-     "start": null,
-     "end": null,
-     "period": "선착순 접수",
-     "regions": [
-      "충북"
-     ]
-    },
-    {
-     "id": "PBLN_000000000119850",
-     "title": "[서울] 중구ㆍ종로구ㆍ동대문구 2026년 청년일자리도약장려금 사업 참여기업 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119850",
-     "org": "고용노동부",
-     "start": null,
-     "end": null,
-     "period": "상시 접수",
-     "regions": [
-      "서울"
-     ]
-    },
-    {
-     "id": "PBLN_000000000119795",
-     "title": "[서울] 2026년 청년일자리도약장려금 사업 참여기업 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119795",
-     "org": "고용노동부",
-     "start": null,
-     "end": null,
-     "period": "상시 접수",
-     "regions": [
-      "서울"
-     ]
-    },
-    {
-     "id": "PBLN_000000000119493",
-     "title": "[경북ㆍ대구] 2026년 청년 일자리 도약장려금 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119493",
-     "org": "고용노동부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "대구",
-      "경북"
-     ]
-    },
-    {
-     "id": "PBLN_000000000119240",
-     "title": "[울산] 2026년 고용노동부 청년일자리도약장려금사업 참여기업 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119240",
-     "org": "울산광역시",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "울산"
      ]
     }
    ]
@@ -180,20 +53,7 @@
   "육아휴직 대체인력·업무분담 지원금": {
    "kind": "law",
    "national": [],
-   "local": [
-    {
-     "id": "PBLN_000000000119253",
-     "title": "[전북] 2026년 육아휴직 대체인력 근로자 지원사업 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119253",
-     "org": "전북특별자치도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "전북"
-     ]
-    }
-   ]
+   "local": []
   },
   "통합고용세액공제": {
    "kind": "law",
@@ -252,32 +112,8 @@
   },
   "소상공인 온라인 판로지원": {
    "kind": "notice",
-   "national": [
-    {
-     "id": "PBLN_000000000119739",
-     "title": "2026년 소상공인 온라인판로 지원사업 참여기업 모집공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119739",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "세부사업별 상이",
-     "regions": []
-    }
-   ],
-   "local": [
-    {
-     "id": "PBLN_000000000125890",
-     "title": "[울산] 2026년 소상공인 온라인 판로ㆍ마케팅 지원 사업 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125890",
-     "org": "울산광역시",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "울산"
-     ]
-    }
-   ]
+   "national": [],
+   "local": []
   },
   "노란우산공제": {
    "kind": "law",
@@ -301,44 +137,9 @@
      "end": null,
      "period": "세부사업별 상이",
      "regions": []
-    },
-    {
-     "id": "PBLN_000000000128098",
-     "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
     }
    ],
-   "local": [
-    {
-     "id": "PBLN_000000000120023",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120023",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    },
-    {
-     "id": "PBLN_000000000117526",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117526",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    }
-   ]
+   "local": []
   },
   "청년고용연계자금": {
    "kind": "notice",
@@ -352,44 +153,9 @@
      "end": null,
      "period": "세부사업별 상이",
      "regions": []
-    },
-    {
-     "id": "PBLN_000000000128098",
-     "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
     }
    ],
-   "local": [
-    {
-     "id": "PBLN_000000000120023",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120023",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    },
-    {
-     "id": "PBLN_000000000117526",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117526",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    }
-   ]
+   "local": []
   },
   "신용취약소상공인자금": {
    "kind": "notice",
@@ -403,44 +169,9 @@
      "end": null,
      "period": "세부사업별 상이",
      "regions": []
-    },
-    {
-     "id": "PBLN_000000000128098",
-     "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
     }
    ],
-   "local": [
-    {
-     "id": "PBLN_000000000120023",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120023",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    },
-    {
-     "id": "PBLN_000000000117526",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117526",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    }
-   ]
+   "local": []
   },
   "소상공인 대환대출": {
    "kind": "notice",
@@ -454,44 +185,9 @@
      "end": null,
      "period": "세부사업별 상이",
      "regions": []
-    },
-    {
-     "id": "PBLN_000000000128098",
-     "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
     }
    ],
-   "local": [
-    {
-     "id": "PBLN_000000000120023",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120023",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    },
-    {
-     "id": "PBLN_000000000117526",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117526",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    }
-   ]
+   "local": []
   },
   "긴급경영안정자금 (재해 피해)": {
    "kind": "notice",
@@ -505,68 +201,9 @@
      "end": null,
      "period": "세부사업별 상이",
      "regions": []
-    },
-    {
-     "id": "PBLN_000000000128098",
-     "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
     }
    ],
-   "local": [
-    {
-     "id": "PBLN_000000000120138",
-     "title": "[인천] 중동 수출 중소기업 긴급 경영안정자금 지원 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120138",
-     "org": "인천광역시",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "인천"
-     ]
-    },
-    {
-     "id": "PBLN_000000000120102",
-     "title": "[전북] 2026년 중동분쟁 대응 수출입기업 긴급 경영안정자금 지원계획 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120102",
-     "org": "전북특별자치도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "전북"
-     ]
-    },
-    {
-     "id": "PBLN_000000000120023",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120023",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    },
-    {
-     "id": "PBLN_000000000117526",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117526",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    }
-   ]
+   "local": []
   },
   "긴급경영안정자금 (일시적 경영애로)": {
    "kind": "notice",
@@ -580,44 +217,9 @@
      "end": null,
      "period": "세부사업별 상이",
      "regions": []
-    },
-    {
-     "id": "PBLN_000000000128098",
-     "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
     }
    ],
-   "local": [
-    {
-     "id": "PBLN_000000000120023",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120023",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    },
-    {
-     "id": "PBLN_000000000117526",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117526",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    }
-   ]
+   "local": []
   },
   "희망리턴패키지 경영개선 지원": {
    "kind": "notice",
@@ -626,28 +228,7 @@
   },
   "희망리턴패키지 (폐업·재창업)": {
    "kind": "notice",
-   "national": [
-    {
-     "id": "PBLN_000000000117676",
-     "title": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117676",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "세부사업별 상이",
-     "regions": []
-    },
-    {
-     "id": "PBLN_000000000117673",
-     "title": "2026년 희망리턴패키지 특화취업지원 소상공인 모집 수정 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117673",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
-    }
-   ],
+   "national": [],
    "local": []
   },
   "재도전특별자금": {
@@ -662,44 +243,9 @@
      "end": null,
      "period": "세부사업별 상이",
      "regions": []
-    },
-    {
-     "id": "PBLN_000000000128098",
-     "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
     }
    ],
-   "local": [
-    {
-     "id": "PBLN_000000000120023",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120023",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    },
-    {
-     "id": "PBLN_000000000117526",
-     "title": "[경남] 2026년 소상공인 정책자금 운용계획 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117526",
-     "org": "경상남도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "경남"
-     ]
-    }
-   ]
+   "local": []
   },
   "스마트상점 기술보급": {
    "kind": "notice",
@@ -718,62 +264,13 @@
   },
   "여성기업 지원": {
    "kind": "notice",
-   "national": [
-    {
-     "id": "PBLN_000000000118204",
-     "title": "2026년 여성기업 육성사업 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118204",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "세부사업별 상이",
-     "regions": []
-    }
-   ],
+   "national": [],
    "local": []
   },
   "장애인기업 지원": {
    "kind": "notice",
-   "national": [
-    {
-     "id": "PBLN_000000000120282",
-     "title": "2026년 장애인기업 공공판로(공공입찰ㆍMASㆍ이음장터ㆍ벤처나라ㆍ혁신장터) 컨설팅 지원사업 모집 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120282",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "상시 접수",
-     "regions": []
-    }
-   ],
-   "local": [
-    {
-     "id": "PBLN_000000000126763",
-     "title": "[경북] 2026년 장애인기업 경영개선지원사업 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126763",
-     "org": "경상북도",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "대구",
-      "경북"
-     ]
-    },
-    {
-     "id": "PBLN_000000000126762",
-     "title": "[대구] 2026년 장애인기업 경영개선 지원사업 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126762",
-     "org": "대구광역시",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": [
-      "대구",
-      "경북"
-     ]
-    }
-   ]
+   "national": [],
+   "local": []
   },
   "중소기업 정책자금": {
    "kind": "notice",
@@ -782,16 +279,6 @@
      "id": "PBLN_000000000128512",
      "title": "2027년 중소기업 정책자금 융자계획 공고",
      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128512",
-     "org": "중소벤처기업부",
-     "start": null,
-     "end": null,
-     "period": "예산 소진시까지",
-     "regions": []
-    },
-    {
-     "id": "PBLN_000000000128114",
-     "title": "2026년 중소기업 정책자금 융자계획 변경 공고",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128114",
      "org": "중소벤처기업부",
      "start": null,
      "end": null,
